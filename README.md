@@ -2,7 +2,7 @@ I started thinking about how Doom isn't really tactical enough, and it reminded 
 
 You can stack up to 99 rocket launchers and 99 soulspheres to use later or just to hoard for your collection (because why not...). Also you can manage all replacements in options menu.
 
-Here is a mod showcase video on my YouTube channel: https://www.youtube.com/embed/8qNbxhEfWuI
+Here is a mod showcase video on my YouTube channel: https://www.youtube.com/watch?v=8qNbxhEfWuI
 
 Just a heads-up: keys are NOT included in this mod so it doesn't mess with their logic and automap rendering. But if you want to collect keys too, I already got you covered with another mini mod – Omni Key (https://github.com/Forrixxx/Omni_Key).
 
