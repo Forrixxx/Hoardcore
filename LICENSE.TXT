@@ -1,0 +1,11 @@
+===========================================================================
+Author					: Forrixxx
+Email Address		: sanyan.official@gmail.com
+
+* Copyright / Permissions *
+
+Authors MAY use this mod as a base to build additional mods.
+
+You MAY distribute this WAD/PK3, provided you include this file, with
+no modifications.  You may distribute this file in any electronic 
+format (BBS, Diskette, CD, etc) as long as you include this file intact.

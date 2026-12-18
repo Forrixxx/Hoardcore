@@ -1,0 +1,19 @@
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
+
+version "4.10"
+
+#include "ZSCRIPT/BASE_CLASSES.ZS"
+
+#include "ZSCRIPT/EVENT_HANDLER.ZS"
+
+#include "ZSCRIPT/DOOM_ITEMS.ZS"
+#include "ZSCRIPT/DOOM2_ITEMS.ZS"
+#include "ZSCRIPT/HERETIC_ITEMS.ZS"
+#include "ZSCRIPT/HEXEN_ITEMS.ZS"
+#include "ZSCRIPT/STRIFE_ITEMS.ZS"
+
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================

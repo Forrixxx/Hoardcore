@@ -1,0 +1,104 @@
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
+
+// DOOM
+user bool vacuum_replace_healthbonus = true;
+user bool vacuum_replace_medikit = true;
+user bool vacuum_replace_stimpack = true;
+user bool vacuum_replace_soulsphere = true;
+user bool vacuum_replace_armorbonus = true;
+user bool vacuum_replace_greenarmor = true;
+user bool vacuum_replace_bluearmor = true;
+user bool vacuum_replace_invuln = true;
+user bool vacuum_replace_invis = true;
+user bool vacuum_replace_berserk = true;
+user bool vacuum_replace_lightamp = true;
+user bool vacuum_replace_radsuit = true;
+user bool vacuum_replace_computermap = true;
+user bool vacuum_replace_backpack = true;
+user bool vacuum_replace_clip = true;
+user bool vacuum_replace_clipbox = true;
+user bool vacuum_replace_shell = true;
+user bool vacuum_replace_shellbox = true;
+user bool vacuum_replace_rocket = true;
+user bool vacuum_replace_rocketbox = true;
+user bool vacuum_replace_cell = true;
+user bool vacuum_replace_cellpack = true;
+user bool vacuum_replace_chainsaw = true;
+user bool vacuum_replace_pistol = true;
+user bool vacuum_replace_shotgun = true;
+
+user bool vacuum_replace_chaingun = true;
+user bool vacuum_replace_rocketlauncher = true;
+user bool vacuum_replace_plasmarifle = true;
+user bool vacuum_replace_bfg9000 = true;
+
+// DOOM 2
+user bool vacuum_replace_megasphere = true;
+user bool vacuum_replace_supershotgun = true;
+
+// HERETIC
+user bool vacuum_replace_crystalvial = true;
+user bool vacuum_replace_silvershield = true;
+user bool vacuum_replace_enchantedshield = true;
+user bool vacuum_replace_mapscroll = true;
+user bool vacuum_replace_bagofholding = true;
+user bool vacuum_replace_wandammo = true;
+user bool vacuum_replace_wandhefty = true;
+user bool vacuum_replace_crossbowammo = true;
+user bool vacuum_replace_crossbowhefty = true;
+user bool vacuum_replace_maceammo = true;
+user bool vacuum_replace_macehefty = true;
+user bool vacuum_replace_blasterammo = true;
+user bool vacuum_replace_blasterhefty = true;
+user bool vacuum_replace_skullrodammo = true;
+user bool vacuum_replace_skullrodhefty = true;
+user bool vacuum_replace_phoenixrodammo = true;
+user bool vacuum_replace_phoenixrodhefty = true;
+user bool vacuum_replace_gauntlets = true;
+user bool vacuum_replace_goldwand = true;
+user bool vacuum_replace_crossbow = true;
+user bool vacuum_replace_mace = true;
+user bool vacuum_replace_blaster = true;
+user bool vacuum_replace_skullrod = true;
+user bool vacuum_replace_phoenixrod = true;
+
+// HEXEN
+user bool vacuum_replace_mesharmor = true;
+user bool vacuum_replace_falconshield = true;
+user bool vacuum_replace_platinumhelm = true;
+user bool vacuum_replace_amuletwarding = true;
+user bool vacuum_replace_mana1 = true;
+user bool vacuum_replace_mana2 = true;
+user bool vacuum_replace_mana3 = true;
+user bool vacuum_replace_fweapaxe = true;
+user bool vacuum_replace_fweaphammer = true;
+user bool vacuum_replace_cweapstaff = true;
+user bool vacuum_replace_cweapflame = true;
+user bool vacuum_replace_mweapfrost = true;
+user bool vacuum_replace_mweaplightning = true;
+
+// STRIFE
+user bool vacuum_replace_electricbolts = true;
+user bool vacuum_replace_poisonbolts = true;
+user bool vacuum_replace_clipofbullets = true;
+user bool vacuum_replace_boxofbullets = true;
+user bool vacuum_replace_minimissiles = true;
+user bool vacuum_replace_crateofmissiles = true;
+user bool vacuum_replace_hegrenades = true;
+user bool vacuum_replace_phosphorusgrenades = true;
+user bool vacuum_replace_energypod = true;
+user bool vacuum_replace_energypack = true;
+user bool vacuum_replace_strifecrossbow = true;
+user bool vacuum_replace_strifecrossbow2 = true;
+user bool vacuum_replace_assaultgun = true;
+user bool vacuum_replace_flamethrower = true;
+user bool vacuum_replace_minimissilelauncher = true;
+user bool vacuum_replace_strifegrenadelauncher = true;
+user bool vacuum_replace_strifegrenadelauncher2 = true;
+user bool vacuum_replace_mauler = true;
+user bool vacuum_replace_ammosatchel = true;
+user bool vacuum_replace_strifemap = true;
+user bool vacuum_replace_leatherarmor = true;
+user bool vacuum_replace_metalarmor = true;

@@ -1,0 +1,8 @@
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
+
+GameInfo
+{
+    AddEventHandlers = "LootVacuumEventHandler"
+}

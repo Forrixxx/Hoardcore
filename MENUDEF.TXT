@@ -1,0 +1,182 @@
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
+
+OptionMenu "LootVacuumSettingsMenu"
+{
+    Title "Loot Vacuum Settings"
+	
+    Submenu "Doom Items",			"LootVacuumDoomMenu"
+    Submenu "Doom 2 Items",		"LootVacuumDoom2Menu"
+    Submenu "Heretic Items",		"LootVacuumHereticMenu"
+    Submenu "Hexen Items",		"LootVacuumHexenMenu"
+    Submenu "Strife Items",			"LootVacuumStrifeMenu"
+}
+
+// DOOM
+
+OptionMenu "LootVacuumDoomMenu"
+{
+    Title "Loot Vacuum Settings - Doom Items"
+    
+    StaticText "Health & Armor"
+    Option "Replace Health Bonus? ", "vacuum_replace_healthbonus", "OnOff"
+    Option "Replace Medikit? ", "vacuum_replace_medikit", "OnOff"
+    Option "Replace Stimpack? ", "vacuum_replace_stimpack", "OnOff"
+    Option "Replace Soulsphere? ", "vacuum_replace_soulsphere", "OnOff"
+    Option "Replace Armor Bonus? ", "vacuum_replace_armorbonus", "OnOff"
+    Option "Replace Green Armor? ", "vacuum_replace_greenarmor", "OnOff"
+    Option "Replace Blue Armor? ", "vacuum_replace_bluearmor", "OnOff"
+	
+    StaticText ""
+    StaticText "Powerups"
+    Option "Replace Invulnerability Sphere? ", "vacuum_replace_invuln", "OnOff"
+    Option "Replace Partial Invisibility? ", "vacuum_replace_invis", "OnOff"
+    Option "Replace Berserk Pack? ", "vacuum_replace_berserk", "OnOff"
+    Option "Replace Light Amplification Visor? ", "vacuum_replace_lightamp", "OnOff"
+    Option "Replace Radiation Shielding Suit? ", "vacuum_replace_radsuit", "OnOff"
+    Option "Replace Computer Area Map? ", "vacuum_replace_computermap", "OnOff"
+    Option "Replace Backpack? ", "vacuum_replace_backpack", "OnOff"
+	
+    StaticText ""
+    StaticText "Ammo & Weapons"
+    Option "Replace Clip? ", "vacuum_replace_clip", "OnOff"
+    Option "Replace Box of Bullets? ", "vacuum_replace_clipbox", "OnOff"
+    Option "Replace Shotgun Shells? ", "vacuum_replace_shell", "OnOff"
+    Option "Replace Box of Shells? ", "vacuum_replace_shellbox", "OnOff"
+    Option "Replace Rocket? ", "vacuum_replace_rocket", "OnOff"
+    Option "Replace Box of Rocket? ", "vacuum_replace_rocketbox", "OnOff"
+    Option "Replace Energy Cell? ", "vacuum_replace_cell", "OnOff"
+    Option "Replace Energy Cell Pack? ", "vacuum_replace_cellpack", "OnOff"
+	
+    Option "Replace Chainsaw? ", "vacuum_replace_chainsaw", "OnOff"
+    Option "Replace Pistol? ", "vacuum_replace_pistol", "OnOff"
+    Option "Replace Shotgun? ", "vacuum_replace_shotgun", "OnOff"
+    Option "Replace Chaingun? ", "vacuum_replace_chaingun", "OnOff"
+    Option "Replace Rocket Launcher? ", "vacuum_replace_rocketlauncher", "OnOff"
+    Option "Replace Plasma Rifle? ", "vacuum_replace_plasmarifle", "OnOff"
+    Option "Replace BFG9000? ", "vacuum_replace_bfg9000", "OnOff"
+}
+
+// DOOM 2
+
+OptionMenu "LootVacuumDoom2Menu"
+{
+    Title "Loot Vacuum Settings - Doom 2 Items"
+    
+    Option "Replace Super Shotgun? ", "vacuum_replace_supershotgun", "OnOff"
+    Option "Replace Megasphere? ", "vacuum_replace_megasphere", "OnOff"
+}
+
+// HERETIC
+
+OptionMenu "LootVacuumHereticMenu"
+{
+    Title "Loot Vacuum Settings - Heretic Items"
+	
+    StaticText "Health & Armor"
+    Option "Replace Crystal Vial? ", "vacuum_replace_crystalvial", "OnOff"
+    Option "Replace Silver Shield? ", "vacuum_replace_silvershield", "OnOff"
+    Option "Replace Enchanted Shield? ", "vacuum_replace_enchantedshield", "OnOff"
+	
+    StaticText ""
+    StaticText "Powerups"
+    Option "Replace Map Scroll? ", "vacuum_replace_mapscroll", "OnOff"
+    Option "Replace Bag of Holding? ", "vacuum_replace_bagofholding", "OnOff"
+	
+    StaticText ""
+    StaticText "Ammo & Weapons"
+    Option "Replace Wand Crystals? ", "vacuum_replace_wandammo", "OnOff"
+    Option "Replace Geode of Crystals? ", "vacuum_replace_wandhefty", "OnOff"
+    Option "Replace Ethereal Arrows? ", "vacuum_replace_crossbowammo", "OnOff"
+    Option "Replace Quiver of Arrows? ", "vacuum_replace_crossbowhefty", "OnOff"
+    Option "Replace Mace Spheres? ", "vacuum_replace_maceammo", "OnOff"
+    Option "Replace Pile of Mace Spheres? ", "vacuum_replace_macehefty", "OnOff"
+    Option "Replace Claw Orbs? ", "vacuum_replace_blasterammo", "OnOff"
+    Option "Replace Energy Orbs? ", "vacuum_replace_blasterhefty", "OnOff"
+    Option "Replace Lesser Runes? ", "vacuum_replace_skullrodammo", "OnOff"
+    Option "Replace Greater Runes? ", "vacuum_replace_skullrodhefty", "OnOff"
+    Option "Replace Flame Orbs? ", "vacuum_replace_phoenixrodammo", "OnOff"
+    Option "Replace Inferno Orbs? ", "vacuum_replace_phoenixrodhefty", "OnOff"
+	
+    Option "Replace Gauntlets of the Necromancer? ", "vacuum_replace_gauntlets", "OnOff"
+    Option "Replace Elven Wand? ", "vacuum_replace_goldwand", "OnOff"
+    Option "Replace Ethereal Crossbow? ", "vacuum_replace_crossbow", "OnOff"
+    Option "Replace Firemace? ", "vacuum_replace_mace", "OnOff"
+    Option "Replace Dragon Claw? ", "vacuum_replace_blaster", "OnOff"
+    Option "Replace Hellstaff? ", "vacuum_replace_skullrod", "OnOff"
+    Option "Replace Phoenix Rod? ", "vacuum_replace_phoenixrod", "OnOff"
+}
+
+// HEXEN
+
+OptionMenu "LootVacuumHexenMenu"
+{
+	Title "Loot Vacuum Settings - Hexen Items"
+	
+    StaticText "Health & Armor"
+    Option "Replace Mesh Armor? ", "vacuum_replace_mesharmor", "OnOff"
+    Option "Replace Falcon Shield? ", "vacuum_replace_falconshield", "OnOff"
+    Option "Replace Platinum Helm? ", "vacuum_replace_platinumhelm", "OnOff"
+    Option "Replace Amulet of Warding? ", "vacuum_replace_amuletwarding", "OnOff"
+	
+    StaticText ""
+    StaticText "Ammo & Weapons"
+    Option "Replace Blue Mana? ", "vacuum_replace_mana1", "OnOff"
+    Option "Replace Green Mana? ", "vacuum_replace_mana2", "OnOff"
+    Option "Replace Combined Mana? ", "vacuum_replace_mana3", "OnOff"
+	
+    Option "Replace Timon's Axe? ", "vacuum_replace_fweapaxe", "OnOff"
+    Option "Replace Hammer of Retribution? ", "vacuum_replace_fweaphammer", "OnOff"
+    Option "Replace Serpent Staff? ", "vacuum_replace_cweapstaff", "OnOff"
+    Option "Replace Firestorm? ", "vacuum_replace_cweapflame", "OnOff"
+    Option "Replace Frost Shards? ", "vacuum_replace_mweapfrost", "OnOff"
+    Option "Replace Arc of Death? ", "vacuum_replace_mweaplightning", "OnOff"
+}
+
+// STRIFE
+
+OptionMenu "LootVacuumStrifeMenu"
+{
+	Title "Loot Vacuum Settings - Strife Items"
+	
+    StaticText "Health & Armor"
+    Option "Replace Leather Armor? ", "vacuum_replace_leatherarmor", "OnOff"
+    Option "Replace Metal Armor? ", "vacuum_replace_metalarmor", "OnOff"
+	
+    StaticText ""
+    StaticText "Powerups"
+    Option "Replace Ammo Satchel? ", "vacuum_replace_ammosatchel", "OnOff"
+    Option "Replace Map? ", "vacuum_replace_strifemap", "OnOff"
+
+    StaticText ""
+    StaticText "Ammo & Weapons"
+    Option "Replace Electric Bolts? ", "vacuum_replace_electricbolts", "OnOff"
+    Option "Replace Poison Bolts? ", "vacuum_replace_poisonbolts", "OnOff"
+    Option "Replace Clip of Bullets? ", "vacuum_replace_clipofbullets", "OnOff"
+    Option "Replace Box of Bullets? ", "vacuum_replace_boxofbullets", "OnOff"
+    Option "Replace Mini-Missiles? ", "vacuum_replace_minimissiles", "OnOff"
+    Option "Replace Crate of Missiles? ", "vacuum_replace_crateofmissiles", "OnOff"
+    Option "Replace HE-Grenades Rounds? ", "vacuum_replace_hegrenades", "OnOff"
+    Option "Replace Phosphorus-Grenade Rounds? ", "vacuum_replace_phosphorusgrenades", "OnOff"
+    Option "Replace Energy Pod? ", "vacuum_replace_energypod", "OnOff"
+    Option "Replace Energy Pack? ", "vacuum_replace_energypack", "OnOff"
+	
+    Option "Replace Crossbow (Electric)? ", "vacuum_replace_strifecrossbow", "OnOff"
+    Option "Replace Crossbow (Poison)? ", "vacuum_replace_strifecrossbow2", "OnOff"
+    Option "Replace Assault Gun? ", "vacuum_replace_assaultgun", "OnOff"
+    Option "Replace Flame Thrower? ", "vacuum_replace_flamethrower", "OnOff"
+    Option "Replace Mini-Missile Launcher? ", "vacuum_replace_minimissilelauncher", "OnOff"
+    Option "Replace Grenade Launcher (HE)? ", "vacuum_replace_strifegrenadelauncher", "OnOff"
+    Option "Replace Grenade Launcher (Phosphorus)? ", "vacuum_replace_strifegrenadelauncher2", "OnOff"
+    Option "Replace Mauler? ", "vacuum_replace_mauler", "OnOff"
+}
+
+AddOptionMenu "OptionsMenu"
+{
+    Submenu "Loot Vacuum by Forrixxx", "LootVacuumSettingsMenu"
+}
+
+// ==========================================
+// MADE BY FORRIXXX
+// ==========================================
